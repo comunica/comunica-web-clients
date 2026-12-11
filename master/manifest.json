@@ -1,0 +1,15 @@
+{
+  "name": "master",
+  "directory": "master",
+  "sha": "ac2c3565a014d47ac7cab0d77b292d9027c40169",
+  "release": false,
+  "sourceUrl": "https://github.com/comunica/comunica/commit/ac2c3565a014d47ac7cab0d77b292d9027c40169",
+  "date": "2026-12-11T13:56:43.313Z",
+  "clients": [
+    {
+      "id": "default",
+      "label": "Default",
+      "description": "The default config of Comunica SPARQL."
+    }
+  ]
+}

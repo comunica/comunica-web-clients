@@ -1,0 +1,15 @@
+{
+  "name": "v5.6.0",
+  "directory": "v5.6",
+  "sha": "50df20db768a7eb3232d980576844b52d55cd30f",
+  "release": true,
+  "sourceUrl": "https://github.com/comunica/comunica/releases/tag/v5.6.0",
+  "date": "2026-12-11T13:33:49.324Z",
+  "clients": [
+    {
+      "id": "default",
+      "label": "Default",
+      "description": "The default config of Comunica SPARQL."
+    }
+  ]
+}
