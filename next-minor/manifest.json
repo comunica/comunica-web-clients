@@ -1,0 +1,15 @@
+{
+  "name": "next/minor",
+  "directory": "next-minor",
+  "sha": "7a8e80507ced4e04a3ad4119b704c211c4250909",
+  "release": false,
+  "sourceUrl": "https://github.com/comunica/comunica/commit/7a8e80507ced4e04a3ad4119b704c211c4250909",
+  "date": "2026-12-31T11:26:23.165Z",
+  "clients": [
+    {
+      "id": "default",
+      "label": "Default",
+      "description": "The default config of Comunica SPARQL."
+    }
+  ]
+}
